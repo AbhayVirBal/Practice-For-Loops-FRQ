@@ -1,4 +1,4 @@
-public class CodeValidator{
+/*public class CodeValidator{
     public static boolean hasAllUniqueDigits(int num){
         for(int i = num; i>0; i /= 10){
             int currentDigit =  n % 10;
@@ -15,13 +15,13 @@ public class CodeValidator{
         int total = 0;
         String checkString = "";
         for(int i = 0; i < codeLog.length(); i++){
-            while(codeLog.charAt[i] != "-"){
+            while(codeLog.substring(i) != "-"){
                 checkString += codeLog.substring(i, i+1);
             }
-            if(codeLog.charAt[i] == "-"){
-                total++;
+            if(codeLog.substring(i) == "-"){
+                checkString = (int) checkString;
                 
             }
         }
     }
-}
+}*/
